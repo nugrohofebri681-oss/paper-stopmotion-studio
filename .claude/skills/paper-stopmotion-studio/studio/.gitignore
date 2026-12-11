@@ -1,0 +1,4 @@
+assets_cache/
+out/
+__pycache__/
+*.tmp.mp4
